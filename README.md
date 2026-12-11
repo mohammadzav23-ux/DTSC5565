@@ -21,6 +21,7 @@ worked example, in the course's 8-section structured format.
 | Module 8 | Ch 8 — Software Testing | [The Adversary's Playbook](Module_08/Ch8_Adversarys_Playbook_Testing_Prompt.md) |
 | Module 9 | Ch 9 — Software Evolution | [Garden, Not Machine](Module_09/Ch9_Garden_Evolution_Prompt.md) |
 | Assignment 1 | Agents & routers | [Agent + router code, tests, reflection](Assignment_01/README.md) |
+| Final Project | SeedVault | [Project Brief](Final_Project/Project_Brief.md) · [Project Workbook](Final_Project/Project_Workbook.md) · [Project Prompt](Final_Project/Mohammad_Javed_project.md) |
 
 **Final project:** SeedVault, a community seed library manager — one structured
 project prompt directing the se-agent framework's Chapter 5–8 engineering agents
