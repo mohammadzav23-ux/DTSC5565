@@ -11,7 +11,7 @@ worked example, in the course's 8-section structured format.
 
 | Module | Chapter | Deliverable |
 |---|---|---|
-| Module 1 | Ch 1 — Introduction | [Lab 1 reflection + case-study field notebook](Module_01/Module_1_Lab_and_Case_Studies.md) |
+| Module 1 | Ch 1 — Introduction | [Case Study Worksheet (filled)](Module_01/Module_1_CaseStudy_Worksheet.docx) · [Lab 1 reflection + field notebook](Module_01/Module_1_Lab_and_Case_Studies.md) |
 | Module 2 | Ch 2 — Software Processes | [The Process Flight Recorder](Module_02/Ch2_Process_Flight_Recorder_Prompt.md) |
 | Module 3 | Ch 3 — Agile Development | [XP activity (test-first) + The Two-Door Interview](Module_03/Module_3_XP_Activity_and_Agile_Prompt.md) · [About Me page](Module_03/about-me/index.html) |
 | Module 4 | Ch 4 — Requirements Engineering | [The Requirements Courtroom](Module_04/Ch4_Requirements_Courtroom_Prompt.md) |
