@@ -20,6 +20,9 @@ worked example, in the course's 8-section structured format.
 | Module 7 | Ch 7 — Design and Implementation | [The Workshop Bench](Module_07/Ch7_Workshop_Bench_Design_Prompt.md) |
 | Module 8 | Ch 8 — Software Testing | [The Adversary's Playbook](Module_08/Ch8_Adversarys_Playbook_Testing_Prompt.md) |
 | Module 9 | Ch 9 — Software Evolution | [Garden, Not Machine](Module_09/Ch9_Garden_Evolution_Prompt.md) |
+| Module 11 | se-agent fork + prompts | [Fork with my prompts in prompts/](https://github.com/mohammadzav23-ux/se-agent) |
+| Module 12 | Prompt vs Agent challenge | [Completed notebook — 9 of 9 checks pass](Module_12/Prompt_vs_Agent_Challenge_Mohammad_Javed.ipynb) |
+| Module 14 | Full Spec in se-agent fork | [Fork with completed docs/FULL_SPEC.md](https://github.com/mohammadzav23-ux/se-agent) |
 | Assignment 1 | Agents & routers | [Agent + router code, tests, reflection](Assignment_01/README.md) |
 | Final Project | SeedVault | [Project Brief](Final_Project/Project_Brief.md) · [Project Workbook](Final_Project/Project_Workbook.md) · [Project Prompt](Final_Project/Mohammad_Javed_project.md) |
 
